@@ -7,6 +7,7 @@ Iteration 1
 * Login System      | Xinyi Liu  | 2
 * Account info update | Xinyi Liu  | 3
 * Table User (Database)  | Xinyi Liu  | 2 
+
 Iteration 2
 * PhotoLibrary(Listing Images) | Xinyi Liu  | 4
 * PhotoLibrary(Edit/Delete Image)  | Xinyi Liu  | 4
