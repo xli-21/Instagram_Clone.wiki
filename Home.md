@@ -1,4 +1,4 @@
-Instagram_Clone is a photo-sharing social networking service that is a clone version of Instagram and builds with SpringMVC. 
+Instagram_Clone is a photo-sharing social networking service that is a clone version of Instagram and builds with SpringMVC. Later change to Springboot.
 
 
 Project Schedule
@@ -12,3 +12,7 @@ Iteration 2
 * PhotoLibrary(Listing Images) | Xinyi Liu  | 4
 * PhotoLibrary(Edit/Delete Image)  | Xinyi Liu  | 4
 * Comment-host-part  | Xinyi Liu  | 2
+
+Iteration 2
+* Search Users | Xinyi Liu  | 5
+* View Other user account details and their photo library.
