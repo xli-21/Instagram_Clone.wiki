@@ -13,6 +13,6 @@ Iteration 2
 * PhotoLibrary(Edit/Delete Image)  | Xinyi Liu  | 4
 * Comment-host-part  | Xinyi Liu  | 2
 
-Iteration 2
+Iteration 3
 * Search Users | Xinyi Liu  | 5
 * View Other user account details and their photo library.
